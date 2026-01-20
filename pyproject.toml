@@ -1,0 +1,17 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "dl_catalogue"
+authors = [{name = "Daniele Linaro", email = "daniele.linaro@polimi.it"}]
+readme = "README.rst"
+license = {file = "LICENSE"}
+dynamic = ["version", "description"]
+dependencies = ["nmodl-glia~=7.0"]
+
+[project.entry-points."glia.package"]
+"dl_catalogue" = "dl_catalogue:package"
+
+[tool.glia.package]
+mod-dir = "mods"
